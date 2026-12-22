@@ -1,0 +1,179 @@
+{
+  "id": "r_2026_12_06_why-is-airport-wi-fi-free",
+  "question": "Why is airport Wi-Fi free?",
+  "pillar": "hidden-truths",
+  "take": "Airport Wi-Fi can be free, but your information shouldn't be.",
+  "series": null,
+  "target_duration_s": 50,
+  "scenes": [
+    {
+      "no": 1,
+      "beat": "question",
+      "narration": "Airport मा Wi-Fi किन free हुन्छ? के airport ले साँच्चै नै सित्तैमा internet बाँडिरहेको हो?",
+      "on_screen_text": "Why Is Airport Wi-Fi Free? 🤔",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Stock clip: airport terminal wifi",
+        "stock_query": "airport terminal wifi",
+        "stock_alternatives": [
+          "airport departure hall",
+          "airplane window"
+        ]
+      }
+    },
+    {
+      "no": 2,
+      "beat": "reveal",
+      "narration": "Free त हो... तर यसको पछाडि केही कारण छन्।",
+      "on_screen_text": "Free... But Why?",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Stock clip: airport waiting area",
+        "stock_query": "airport waiting area",
+        "stock_alternatives": [
+          "airport gate passengers",
+          "airport"
+        ]
+      }
+    },
+    {
+      "no": 3,
+      "beat": "mechanism",
+      "narration": "पहिलो, airport का लागि Wi-Fi अहिले बिजुली र पानीजस्तै basic सुविधा भइसकेको छ। Flight delay हुँदा यात्रुहरू खुसी रहनु airport कै फाइदा हो।",
+      "on_screen_text": "Wi-Fi = Basic Facility",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Passengers waiting at gate using phones",
+        "stock_query": "passengers waiting airport phones",
+        "stock_alternatives": [
+          "airport passengers waiting",
+          "airport lounge"
+        ]
+      }
+    },
+    {
+      "no": 4,
+      "beat": "example",
+      "narration": "दोस्रो, धेरै airport मा login गर्दा email वा phone number माग्छ, वा पहिले एउटा ad देखाउँछ। त्यही information र ad कहिलेकाहीँ Wi-Fi को खर्च उठाउने बाटो बन्छ।",
+      "on_screen_text": "Email • Phone • Ads",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Generic captive-portal login page asking for email, then an ad",
+        "stock_query": "laptop wifi login cafe",
+        "stock_alternatives": [
+          "laptop login screen",
+          "typing email laptop"
+        ]
+      }
+    },
+    {
+      "no": 5,
+      "beat": "nuance",
+      "narration": "तर याद गर्नुहोस्... public Wi-Fi मा तपाईंसँगै सयौँ अपरिचित मानिस एउटै network मा हुन्छन्।",
+      "on_screen_text": "Same Network, Many Strangers",
+      "visual_cue": {
+        "type": "broll",
+        "description": "One router icon with many phone icons connected",
+        "stock_query": "crowded airport people phones",
+        "stock_alternatives": [
+          "crowd using smartphones",
+          "busy airport crowd"
+        ]
+      }
+    },
+    {
+      "no": 6,
+      "beat": "takeaway",
+      "narration": "त्यसैले airport को Wi-Fi सित्तैमा हुन सक्छ... तर तपाईंको information सित्तैमा दिनु हुँदैन।",
+      "on_screen_text": "Free Wi-Fi ≠ Free Data",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Stock clip: airport terminal walking",
+        "stock_query": "airport terminal walking",
+        "stock_alternatives": [
+          "travelers walking airport",
+          "airport"
+        ]
+      }
+    },
+    {
+      "no": 7,
+      "beat": "action_question",
+      "narration": "Public Wi-Fi मा banking app चलाउने जस्ता काम नगर्नुहोस्, र website https बाट खुलेको छ कि छैन हेर्नुहोस्। तपाईंले airport को Wi-Fi मा login गर्दा के-के information दिनुभएको छ?",
+      "on_screen_text": "Avoid Banking on Public Wi-Fi",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Browser address bar with https and padlock highlighted",
+        "stock_query": "online banking phone",
+        "stock_alternatives": [
+          "mobile payment phone",
+          "smartphone lock screen"
+        ]
+      }
+    }
+  ],
+  "cover": {
+    "headline_lines": [
+      "Airport मा",
+      "Wi-Fi किन",
+      "FREE हुन्छ?"
+    ],
+    "highlight_word": "FREE",
+    "accent_word": "किन",
+    "icon": "wifi",
+    "pose": "thinking"
+  },
+  "captions": {
+    "facebook": "Airport मा Wi-Fi किन free हुन्छ? ✈️\nसित्तैमा internet दिनुको पछाडि airport का आफ्नै कारण हुन्छन्, र तपाईंको information पनि त्यसको भाग हुन सक्छ।\nतपाईंले airport Wi-Fi मा login गर्दा के-के information दिनुभएको छ? 👇",
+    "instagram": "Airport मा Wi-Fi किन free हुन्छ? ✈️\nसित्तैमा internet को पछाडि केही कारण छन्।\nतपाईंले login गर्दा के-के information दिनुभएको छ? 👇",
+    "tiktok": "Airport Wi-Fi साँच्चै free हो? ✈️ 👇"
+  },
+  "hashtags": {
+    "facebook": [
+      "#TechExplained",
+      "#NepaliTech",
+      "#WiFi",
+      "#Privacy",
+      "#CyberSecurity"
+    ],
+    "instagram": [
+      "#TechExplained",
+      "#NepaliTech",
+      "#WiFi",
+      "#Privacy",
+      "#CyberSecurity"
+    ],
+    "tiktok": [
+      "#TechExplained",
+      "#NepaliTech",
+      "#WiFi",
+      "#Privacy"
+    ]
+  },
+  "fact_check": [
+    {
+      "claim": "Many airports offer free Wi-Fi as a passenger amenity to improve the waiting experience.",
+      "confidence": "High",
+      "evidence": "Airport operator service pages and airport customer-experience industry reports."
+    },
+    {
+      "claim": "Many public/airport Wi-Fi login pages ask for an email, phone number or show an ad before access.",
+      "confidence": "High",
+      "evidence": "Common captive-portal practice; visible on airport Wi-Fi login pages and their privacy policies."
+    },
+    {
+      "claim": "Collected contact data and advertising can help fund free Wi-Fi in some cases.",
+      "confidence": "Medium",
+      "evidence": "Wi-Fi provider business models (sponsored access, marketing opt-ins); varies by airport, hence 'कहिलेकाहीँ'."
+    },
+    {
+      "claim": "On public Wi-Fi many unknown users share the same network, so sensitive activity carries more risk; HTTPS protects the content of a connection.",
+      "confidence": "High",
+      "evidence": "Consumer security guidance from national cybersecurity agencies (e.g. CISA, NCSC)."
+    }
+  ],
+  "criticisms": [
+    "Some airports fund Wi-Fi from operations with no data collection — handled by saying 'कहिलेकाहीँ' and listing two separate reasons.",
+    "HTTPS makes public Wi-Fi much safer than it used to be — the action recommends checking HTTPS and only avoids high-risk tasks like banking, not all use."
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "r_2026_12_06_how-does-shazam-identify-a-song",
+  "question": "How does Shazam identify a song in seconds?",
+  "pillar": "how-does-it-know",
+  "take": "Shazam doesn't understand music — it matches patterns, like a fingerprint.",
+  "series": null,
+  "target_duration_s": 50,
+  "scenes": [
+    {
+      "no": 1,
+      "beat": "question",
+      "narration": "Café मा गीत बजिरहेको छ, तपाईंले Shazam खोल्नुभयो... केही seconds मै गीतको नाम आयो। पूरा गीत नसुनी app ले कसरी चिन्यो?",
+      "on_screen_text": "How Does Shazam Know? 🎵",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Phone held up in a busy café with music playing",
+        "stock_query": "cafe music people",
+        "stock_alternatives": [
+          "coffee shop",
+          "people cafe"
+        ]
+      }
+    },
+    {
+      "no": 2,
+      "beat": "reveal",
+      "narration": "किनभने Shazam ले गीत बुझ्दैन... गीतको fingerprint हेर्छ।",
+      "on_screen_text": "It Reads a Fingerprint",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Stock clip: fingerprint close up",
+        "stock_query": "fingerprint close up",
+        "stock_alternatives": [
+          "fingerprint scan",
+          "fingerprint"
+        ]
+      }
+    },
+    {
+      "no": 3,
+      "beat": "mechanism",
+      "narration": "हरेक recording मा कुन समयमा कुन sound सबैभन्दा बलियो छ भन्ने एउटा unique pattern हुन्छ। Shazam ले phone ले सुनेको केही seconds को pattern निकालेर लाखौँ गीतको database सँग मिलाउँछ।",
+      "on_screen_text": "Pattern → Database Match",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Sound wave turning into a constellation of peak dots, matched against a database",
+        "stock_query": "audio waveform",
+        "stock_alternatives": [
+          "music equalizer",
+          "sound wave"
+        ]
+      }
+    },
+    {
+      "no": 4,
+      "beat": "example",
+      "narration": "Police ले पूरा मान्छे नहेरी fingerprint बाट चिनेजस्तै... त्यसैले café को हल्लामा पनि प्रायः काम गर्छ।",
+      "on_screen_text": "Like a Fingerprint 🔍",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Fingerprint icon morphing into a sound-peak pattern",
+        "stock_query": "fingerprint scan",
+        "stock_alternatives": [
+          "magnifying glass",
+          "detective"
+        ]
+      }
+    },
+    {
+      "no": 5,
+      "beat": "nuance",
+      "narration": "तर याद गर्नुहोस्... आफैँ गाएर सुनाउनुभयो भने original recording को pattern मिल्दैन, त्यसैले Shazam ले प्रायः चिन्दैन।",
+      "on_screen_text": "Humming? Usually No Match",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Stock clip: person singing microphone",
+        "stock_query": "person singing microphone",
+        "stock_alternatives": [
+          "man singing",
+          "karaoke"
+        ]
+      }
+    },
+    {
+      "no": 6,
+      "beat": "takeaway",
+      "narration": "त्यसैले Shazam ले संगीत बुझ्ने होइन... pattern मिलाउने हो।",
+      "on_screen_text": "Not Listening — Matching",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Stock clip: music notes",
+        "stock_query": "music notes",
+        "stock_alternatives": [
+          "headphones music",
+          "music"
+        ]
+      }
+    },
+    {
+      "no": 7,
+      "beat": "action_question",
+      "narration": "अर्को पटक Shazam चलाउँदा phone लाई speaker तिर अलि नजिक लैजानुहोस्। तपाईंले Shazam मा पहिलोपटक कुन गीत खोज्नुभएको थियो?",
+      "on_screen_text": "Hold Your Phone Closer",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Phone held near a speaker",
+        "stock_query": "bluetooth speaker music",
+        "stock_alternatives": [
+          "speaker music",
+          "phone near speaker"
+        ]
+      }
+    }
+  ],
+  "cover": {
+    "headline_lines": [
+      "Shazam ले",
+      "गीत कसरी",
+      "चिन्छ?"
+    ],
+    "highlight_word": "Shazam",
+    "accent_word": "कसरी",
+    "icon": "music-note",
+    "pose": "pointing"
+  },
+  "captions": {
+    "facebook": "Shazam ले केही seconds मै गीत कसरी चिन्छ? 🎵\nपूरा गीत सुन्नै पर्दैन, किनकि यसले अर्कै कुरा हेर्छ।\nतपाईंले Shazam मा पहिलोपटक कुन गीत खोज्नुभएको थियो? 👇",
+    "instagram": "Shazam ले गीत कसरी चिन्छ? 🎵\nपूरा गीत सुन्नै पर्दैन।\nतपाईंको पहिलो Shazam गीत कुन थियो? 👇",
+    "tiktok": "Shazam ले गीत कसरी चिन्छ? 🎵 👇"
+  },
+  "hashtags": {
+    "facebook": [
+      "#TechExplained",
+      "#NepaliTech",
+      "#Shazam",
+      "#Music",
+      "#HowItWorks"
+    ],
+    "instagram": [
+      "#TechExplained",
+      "#NepaliTech",
+      "#Shazam",
+      "#Music",
+      "#HowItWorks"
+    ],
+    "tiktok": [
+      "#TechExplained",
+      "#NepaliTech",
+      "#Shazam",
+      "#Music"
+    ]
+  },
+  "fact_check": [
+    {
+      "claim": "Shazam identifies songs by creating an audio fingerprint from the strongest frequency peaks over time and matching it against a database.",
+      "confidence": "High",
+      "evidence": "Avery Wang, 'An Industrial-Strength Audio Search Algorithm' (2003), Shazam's published method."
+    },
+    {
+      "claim": "A few seconds of audio is usually enough for a match.",
+      "confidence": "High",
+      "evidence": "Same paper; matches from short samples are the design goal."
+    },
+    {
+      "claim": "The method is robust to background noise in many cases.",
+      "confidence": "High",
+      "evidence": "Wang (2003) reports robustness to noise; hence 'प्रायः'."
+    },
+    {
+      "claim": "Shazam matches original recordings, so singing or humming usually does not produce a match.",
+      "confidence": "Medium",
+      "evidence": "Fingerprint matching requires the recording's spectral pattern; Shazam does not advertise hum-to-search (unlike Google's separate feature)."
+    },
+    {
+      "claim": "The database contains millions of songs.",
+      "confidence": "High",
+      "evidence": "Shazam/Apple public statements on catalogue size."
+    }
+  ],
+  "criticisms": [
+    "Live performances or covers can sometimes match — 'प्रायः चिन्दैन' avoids an absolute claim.",
+    "Google offers hum-to-search — not contradicted; the reel is only about Shazam's method."
+  ]
+}

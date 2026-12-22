@@ -1,0 +1,184 @@
+{
+  "id": "r_2026_12_06_why-do-otp-codes-expire-so-fast",
+  "question": "Why do OTP codes expire so fast?",
+  "pillar": "why-does",
+  "take": "An OTP's strength isn't only that it's secret — it's that it dies quickly.",
+  "series": null,
+  "target_duration_s": 50,
+  "scenes": [
+    {
+      "no": 1,
+      "beat": "question",
+      "narration": "Authenticator app मा OTP code हरेक 30 seconds मा किन बदलिन्छ? एउटै code राख्दा के बिग्रन्थ्यो?",
+      "on_screen_text": "Why Does OTP Keep Changing? 🔐",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Authenticator app with countdown timer on a 6-digit code",
+        "stock_query": "smartphone verification code",
+        "stock_alternatives": [
+          "phone notification screen",
+          "smartphone hand"
+        ]
+      }
+    },
+    {
+      "no": 2,
+      "beat": "reveal",
+      "narration": "किनभने code जति छिटो expire हुन्छ, चोर्नेलाई त्यति कम समय मिल्छ।",
+      "on_screen_text": "Less Time for Thieves",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Stock clip: hourglass timer",
+        "stock_query": "hourglass timer",
+        "stock_alternatives": [
+          "clock ticking",
+          "stopwatch"
+        ]
+      }
+    },
+    {
+      "no": 3,
+      "beat": "mechanism",
+      "narration": "तपाईंको phone को app र website सँग एउटै secret key हुन्छ। दुवैले त्यो key र अहिलेको समय मिलाएर एउटै code निकाल्छन्... internet बिना पनि।",
+      "on_screen_text": "Secret Key + Time = Code",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Phone and server icons, each combining a key icon and a clock into the same 6-digit code",
+        "stock_query": "server room lights",
+        "stock_alternatives": [
+          "data center",
+          "smartphone screen hand"
+        ]
+      }
+    },
+    {
+      "no": 4,
+      "beat": "example",
+      "narration": "जस्तै, कसैले तपाईंको screen हेरेर code चोर्यो भने पनि, केही seconds पछि त्यो code काम नलाग्ने हुन्छ।",
+      "on_screen_text": "Stolen Code? Already Expired",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Person glancing at someone else's phone screen",
+        "stock_query": "looking over shoulder phone",
+        "stock_alternatives": [
+          "person using phone public",
+          "phone screen close up"
+        ]
+      }
+    },
+    {
+      "no": 5,
+      "beat": "nuance",
+      "narration": "तर याद गर्नुहोस्... SMS मा आउने OTP को समय भने प्रायः केही मिनेटको हुन्छ, र हरेक service अनुसार फरक हुन्छ।",
+      "on_screen_text": "SMS OTP: Minutes, Varies",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Generic SMS OTP message saying the code is valid for a few minutes",
+        "stock_query": "text message smartphone",
+        "stock_alternatives": [
+          "sms phone",
+          "phone notification"
+        ]
+      }
+    },
+    {
+      "no": 6,
+      "beat": "takeaway",
+      "narration": "त्यसैले OTP को सुरक्षा गोप्य हुनुमा मात्र होइन... छिटो expire हुनुमा पनि छ।",
+      "on_screen_text": "Secret + Short-Lived",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Stock clip: padlock security",
+        "stock_query": "padlock security",
+        "stock_alternatives": [
+          "lock key",
+          "padlock"
+        ]
+      }
+    },
+    {
+      "no": 7,
+      "beat": "action_question",
+      "narration": "र OTP कसैलाई पनि नभन्नुहोस्, bank को staff भनेर फोन गर्नेलाई पनि। तपाईंलाई कहिल्यै OTP माग्ने फोन आएको छ?",
+      "on_screen_text": "Never Share Your OTP",
+      "visual_cue": {
+        "type": "broll",
+        "description": "Phone call icon with a red cross over 'OTP?'",
+        "stock_query": "man talking phone call",
+        "stock_alternatives": [
+          "phone call",
+          "woman phone call"
+        ]
+      }
+    }
+  ],
+  "cover": {
+    "headline_lines": [
+      "OTP Code",
+      "किन छिटो",
+      "EXPIRE हुन्छ?"
+    ],
+    "highlight_word": "EXPIRE",
+    "accent_word": "OTP",
+    "icon": "lock-timer",
+    "pose": "thinking"
+  },
+  "captions": {
+    "facebook": "OTP code किन यति छिटो expire हुन्छ? 🔐\nयसको पछाडि एउटा simple तर smart security idea छ।\nतपाईंलाई कहिल्यै OTP माग्ने फोन आएको छ? 👇",
+    "instagram": "OTP code किन यति छिटो expire हुन्छ? 🔐\nपछाडि एउटा smart security idea छ।\nतपाईंलाई OTP माग्ने फोन आएको छ? 👇",
+    "tiktok": "OTP किन छिटो expire हुन्छ? 🔐 👇"
+  },
+  "hashtags": {
+    "facebook": [
+      "#TechExplained",
+      "#NepaliTech",
+      "#OTP",
+      "#CyberSecurity",
+      "#OnlineSafety"
+    ],
+    "instagram": [
+      "#TechExplained",
+      "#NepaliTech",
+      "#OTP",
+      "#CyberSecurity",
+      "#OnlineSafety"
+    ],
+    "tiktok": [
+      "#TechExplained",
+      "#NepaliTech",
+      "#OTP",
+      "#CyberSecurity"
+    ]
+  },
+  "fact_check": [
+    {
+      "claim": "Authenticator-app codes (TOTP) typically change every 30 seconds.",
+      "confidence": "High",
+      "evidence": "RFC 6238 (TOTP) uses a 30-second default time step; Google Authenticator and similar apps follow it."
+    },
+    {
+      "claim": "The app and the service share a secret key and compute the code from that key and the current time, so the app works without internet.",
+      "confidence": "High",
+      "evidence": "RFC 6238 / RFC 4226 algorithm description."
+    },
+    {
+      "claim": "A short validity window limits how long a stolen code can be used.",
+      "confidence": "High",
+      "evidence": "Stated security rationale in RFC 6238 and authentication guidance."
+    },
+    {
+      "claim": "SMS OTPs are usually valid for a few minutes and the duration varies by service.",
+      "confidence": "High",
+      "evidence": "Bank and service OTP messages state validity windows that differ by provider."
+    },
+    {
+      "claim": "Scammers posing as bank staff ask for OTPs; banks advise never sharing them.",
+      "confidence": "High",
+      "evidence": "Bank and central bank consumer-awareness notices, including in Nepal."
+    }
+  ],
+  "criticisms": [
+    "Servers often accept the previous or next 30-second code to allow for clock drift — 'केही seconds पछि' keeps this accurate without going into detail.",
+    "Real-time phishing can still relay a code within its window — not claimed otherwise; the takeaway says expiry is one part of the security, alongside secrecy."
+  ]
+}

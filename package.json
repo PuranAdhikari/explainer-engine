@@ -1,0 +1,36 @@
+{
+  "name": "explainer-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI pipeline that researches, writes, voices and renders a daily Nepali-English tech explainer reel.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "script": "node src/generate-script.js",
+    "voice": "node src/tts.js",
+    "render-md": "node src/render-md.js",
+    "validate": "node src/validate.js",
+    "render": "node render/scripts/render.mjs",
+    "studio": "cd render && npx remotion studio src/index.jsx",
+    "broll": "node src/fetch-broll.js",
+    "reel": "node src/make-reel.js",
+    "check-voice": "node src/check-elevenlabs.js",
+    "bot": "node src/bot.js",
+    "autostart": "bash scripts/autostart.sh",
+    "pack": "node src/send-pack.js",
+    "music": "node src/get-music.js",
+    "sfx": "python3 scripts/make-sfx.py"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.60.0",
+    "ajv": "^8.17.1",
+    "dotenv": "^16.4.5",
+    "grammy": "^1.48.0",
+    "playwright-core": "^1.66.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": "github:PuranAdhikari/explainer-engine",
+  "license": "MIT"
+}

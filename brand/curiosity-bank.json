@@ -1,0 +1,328 @@
+{
+  "_comment": "Curiosity Bank: every reel starts from one question here. score = /50 (curious, non-tech cares, evergreen, visual, evidence). nepal = 1-10 relevance to people in Nepal (apps, services, prices, situations they actually meet); questions under 7 are dropped. status: new | drafted | used | dropped. The daily picker offers the best 'new' questions by score + nepal, avoiding the pillars of the last 3 reels. Before adding a question, check it isn't already covered: published reels are status 'used'. (Public copy: only topics already published are included, as examples.)",
+  "questions": [
+    {
+      "id": "q001",
+      "question": "How does Google Maps know there's traffic?",
+      "pillar": "how-does-it-know",
+      "score": 49,
+      "status": "used",
+      "note": "Published (Reel #9)",
+      "nepal": 10
+    },
+    {
+      "id": "q002",
+      "question": "Can someone scam you by swapping a shop's payment QR code?",
+      "pillar": "digital-life",
+      "score": 48,
+      "status": "used",
+      "nepal": 10,
+      "reel_id": "r_2026_12_08_can-someone-scam-you-by-swapping-a-shop-",
+      "used_on": "2026-12-08"
+    },
+    {
+      "id": "q003",
+      "question": "Why do websites ask you to accept cookies?",
+      "pillar": "hidden-truths",
+      "score": 48,
+      "status": "used",
+      "note": "Published (Reel #10)",
+      "nepal": 8
+    },
+    {
+      "id": "q004",
+      "question": "Why do OTP codes expire so fast?",
+      "pillar": "why-does",
+      "score": 47,
+      "status": "used",
+      "note": "Back to new on 2026-12-09 (run did not finish)",
+      "nepal": 10,
+      "reel_id": "r_2026_12_10_why-do-otp-codes-expire-so-fast",
+      "used_on": "2026-12-10"
+    },
+    {
+      "id": "q008",
+      "question": "Why is airport Wi-Fi free?",
+      "pillar": "hidden-truths",
+      "score": 49,
+      "status": "used",
+      "note": "Posted 2026-12-08 (made from the sample, outside the bot)",
+      "nepal": 8,
+      "used_on": "2026-12-08"
+    },
+    {
+      "id": "q013",
+      "question": "Can NTC or Ncell see which websites you visit?",
+      "pillar": "hidden-truths",
+      "score": 47,
+      "status": "used",
+      "nepal": 9,
+      "reel_id": "r_2026_12_11_can-ntc-or-ncell-see-which-websites-you-",
+      "used_on": "2026-12-14"
+    },
+    {
+      "id": "q021",
+      "question": "Why does ChatGPT sometimes give wrong answers so confidently?",
+      "pillar": "ai-without-hype",
+      "score": 48,
+      "status": "used",
+      "note": "Published (Reel #7)",
+      "nepal": 9
+    },
+    {
+      "id": "q022",
+      "question": "If ChatGPT feels free, who pays for AI?",
+      "pillar": "ai-without-hype",
+      "score": 46,
+      "status": "used",
+      "note": "Published (Reel #6)",
+      "nepal": 7
+    },
+    {
+      "id": "q023",
+      "question": "Can AI make your next laptop more expensive?",
+      "pillar": "hidden-truths",
+      "score": 45,
+      "status": "used",
+      "note": "Published (Reel #8)",
+      "nepal": 9
+    },
+    {
+      "id": "q024",
+      "question": "Where does a deleted file actually go?",
+      "pillar": "why-does",
+      "score": 47,
+      "status": "used",
+      "note": "Published (Reel #11)",
+      "nepal": 8
+    },
+    {
+      "id": "q025",
+      "question": "Why does YouTube recommend creators you've never watched?",
+      "pillar": "how-does-it-know",
+      "score": 47,
+      "status": "used",
+      "note": "Published (Reel #12)",
+      "nepal": 9
+    },
+    {
+      "id": "q026",
+      "question": "Is a password enough to keep your account safe?",
+      "pillar": "digital-life",
+      "score": 46,
+      "status": "used",
+      "note": "Published (Reel #013, 2FA)",
+      "nepal": 10
+    },
+    {
+      "id": "q027",
+      "question": "Do companies slow down old phones on purpose?",
+      "pillar": "myths-vs-reality",
+      "score": 47,
+      "status": "used",
+      "note": "Published",
+      "nepal": 9
+    },
+    {
+      "id": "q028",
+      "question": "Does closing apps really save battery?",
+      "pillar": "myths-vs-reality",
+      "score": 47,
+      "status": "used",
+      "nepal": 9,
+      "reel_id": "r_2026_12_16_does-closing-apps-really-save-battery",
+      "note": "Skipped on 2026-12-13",
+      "used_on": "2026-12-16"
+    },
+    {
+      "id": "q029",
+      "question": "Does charging your phone overnight damage the battery?",
+      "pillar": "myths-vs-reality",
+      "score": 48,
+      "status": "used",
+      "nepal": 9,
+      "reel_id": "r_2026_12_12_does-charging-your-phone-overnight-damag",
+      "note": "Back to new on 2026-12-12 (run did not finish)",
+      "used_on": "2026-12-14"
+    },
+    {
+      "id": "q033",
+      "question": "Is incognito mode really private?",
+      "pillar": "hidden-truths",
+      "score": 48,
+      "status": "used",
+      "note": "Published (incognito reel)",
+      "nepal": 8
+    },
+    {
+      "id": "q034",
+      "question": "Is your phone secretly listening to show you ads?",
+      "pillar": "hidden-truths",
+      "score": 49,
+      "status": "used",
+      "note": "Published (phone listening / ads reel)",
+      "nepal": 9
+    },
+    {
+      "id": "q037",
+      "question": "How does the internet reach a landlocked country like Nepal?",
+      "pillar": "internet-mysteries",
+      "score": 48,
+      "status": "used",
+      "nepal": 10,
+      "reel_id": "r_2026_12_08_how-does-the-internet-reach-a-landlocked",
+      "used_on": "2026-12-14"
+    },
+    {
+      "id": "q041",
+      "question": "Is money in eSewa or Khalti as safe as money in a bank?",
+      "pillar": "behind-the-scenes",
+      "score": 46,
+      "status": "used",
+      "nepal": 9,
+      "reel_id": "r_2026_12_15_is-money-in-esewa-or-khalti-as-safe-as-m",
+      "used_on": "2026-12-15"
+    },
+    {
+      "id": "q044",
+      "question": "Why does AI need such expensive chips?",
+      "pillar": "ai-without-hype",
+      "score": 46,
+      "status": "used",
+      "note": "Overlaps \"Who pays for AI?\" (chips, data centers) — skipped to avoid repetition",
+      "nepal": 6
+    },
+    {
+      "id": "q045",
+      "question": "How can you tell if a photo was made by AI?",
+      "pillar": "ai-without-hype",
+      "score": 48,
+      "status": "used",
+      "nepal": 9,
+      "reel_id": "r_2026_12_09_how-can-you-tell-if-a-photo-was-made-by-",
+      "used_on": "2026-12-14"
+    },
+    {
+      "id": "q058",
+      "question": "How do scammers get your phone number?",
+      "pillar": "digital-life",
+      "score": 48,
+      "status": "used",
+      "nepal": 10,
+      "reel_id": "r_2026_12_14_how-do-scammers-get-your-phone-number",
+      "used_on": "2026-12-14"
+    },
+    {
+      "id": "q065",
+      "question": "What do recruiters look at first in a résumé?",
+      "pillar": "career",
+      "score": 45,
+      "status": "used",
+      "note": "Published (résumé / no interview calls reel)",
+      "nepal": 9
+    },
+    {
+      "id": "q066",
+      "question": "Will AI replace software engineers?",
+      "pillar": "career",
+      "score": 46,
+      "status": "used",
+      "note": "Published (\"AI took the job you were training for\" reel)",
+      "nepal": 9
+    },
+    {
+      "id": "q068",
+      "question": "Should you choose IT just because it pays well?",
+      "pillar": "career",
+      "score": 44,
+      "status": "used",
+      "note": "Published (career reel)",
+      "nepal": 9
+    },
+    {
+      "id": "q069",
+      "question": "Is a degree enough to get a tech job?",
+      "pillar": "career",
+      "score": 44,
+      "status": "used",
+      "note": "Published (\"Your degree gets you the interview\" reel)",
+      "nepal": 9
+    },
+    {
+      "id": "q070",
+      "question": "Can you work remotely for foreign IT companies from Nepal?",
+      "pillar": "career",
+      "score": 44,
+      "status": "used",
+      "note": "Published (remote jobs clip; topic inferred from hashtags)",
+      "nepal": 9
+    },
+    {
+      "id": "q071",
+      "question": "Why do so many Facebook accounts in Nepal get hacked?",
+      "pillar": "digital-life",
+      "score": 47,
+      "nepal": 10,
+      "status": "used",
+      "reel_id": "r_2026_12_20_why-do-so-many-facebook-accounts-in-nepa",
+      "used_on": "2026-12-20"
+    },
+    {
+      "id": "q079",
+      "question": "Are 'unlimited' data packs really unlimited?",
+      "pillar": "hidden-truths",
+      "score": 46,
+      "nepal": 9,
+      "status": "used",
+      "reel_id": "r_2026_12_13_are-unlimited-data-packs-really-unlimite",
+      "note": "Posted by hand on 2026-12-14",
+      "used_on": "2026-12-14"
+    },
+    {
+      "id": "q089",
+      "question": "How does ConnectIPS move money between banks instantly?",
+      "pillar": "behind-the-scenes",
+      "score": 46,
+      "nepal": 9,
+      "status": "used",
+      "reel_id": "r_2026_12_21_how-does-connectips-move-money-between-b",
+      "used_on": "2026-12-21"
+    },
+    {
+      "id": "q094",
+      "question": "Can your internet company raise its price without NTA's permission?",
+      "pillar": "news-explained",
+      "score": 44,
+      "nepal": 10,
+      "status": "used",
+      "note": "Timely: No Collective Decision to Increase Internet Prices in Nepal- ISPAN (NepaliTelecom, 2026-12-14, https://www.nepalitelecom.com/2026/12/no-collective-decision-to-increase-internet-prices-in-nepal-ispan.html)",
+      "timely_until": "2026-12-19",
+      "reel_id": "r_2026_12_17_can-your-internet-company-raise-its-pric",
+      "used_on": "2026-12-17"
+    },
+    {
+      "id": "q096",
+      "question": "Why do you now need a National ID number to use health insurance in Nepal?",
+      "pillar": "news-explained",
+      "score": 44,
+      "nepal": 10,
+      "status": "used",
+      "note": "Timely: National ID becomes mandatory for health insurance services (TechPana, 2026-12-16, https://techpana.com/national-id-mandatory-health-insurance/)",
+      "timely_until": "2026-12-20",
+      "reel_id": "r_2026_12_18_why-do-you-now-need-a-national-id-number",
+      "used_on": "2026-12-18"
+    },
+    {
+      "id": "q097",
+      "question": "How does Hello Sarkar (1111) work, and can complaining there really fix a problem at a government office?",
+      "pillar": "news-explained",
+      "score": 44,
+      "nepal": 9,
+      "status": "used",
+      "note": "Timely: PM Balen Shah Urges Citizens to Use Hello Sarkar to Report Public Service Complaints (NepaliTelecom, 2026-12-16, https://www.nepalitelecom.com/2026/12/pm-balen-shah-urges-citizens-to-use-hello-sarkar-to-report-public-service-complaints.html)",
+      "timely_until": "2026-12-21",
+      "reel_id": "r_2026_12_22_how-does-hello-sarkar-1111-work-and-can-",
+      "used_on": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "_comment": "Background music for the reels. Source: Pixabay Music, Pixabay Content License (free for commercial use, no attribution needed). Every track here was checked on 2026-12-09 and was NOT marked 'Content ID Registered', so it should not trigger copyright claims. Download with: npm run music",
+  "checked_on": "2026-12-09",
+  "license": "https://pixabay.com/service/license-summary/",
+  "tracks": [
+    {
+      "file": "576594-corporate-upbeat-corporate.mp3",
+      "title": "Upbeat Corporate",
+      "artist": "The_Mountain",
+      "page": "https://pixabay.com/music/corporate-upbeat-corporate-576594/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/08/05/audio_70e1bbcd7e.mp3?filename=the_mountain-upbeat-corporate-576594.mp3"
+    },
+    {
+      "file": "610127-corporate-corporate-upbeat.mp3",
+      "title": "Corporate Upbeat",
+      "artist": "The_Mountain",
+      "page": "https://pixabay.com/music/corporate-corporate-upbeat-610127/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/09/25/audio_c0491f626a.mp3?filename=the_mountain-corporate-upbeat-610127.mp3"
+    },
+    {
+      "file": "587404-beats-lofi-beat-homework-focus-concentra.mp3",
+      "title": "Lofi Beat Homework Focus Concentration",
+      "artist": "alex-morgan",
+      "page": "https://pixabay.com/music/beats-lofi-beat-homework-focus-concentration-587404/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/08/17/audio_af8e8151f8.mp3?filename=alex-morgan-lofi-beat-homework-focus-concentration-587404.mp3"
+    },
+    {
+      "file": "587176-lofi-lofi-lofi-music.mp3",
+      "title": "LoFi Music",
+      "artist": "prettyjohn1",
+      "page": "https://pixabay.com/music/lofi-lofi-lofi-music-587176/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/08/17/audio_8beddb787c.mp3?filename=prettyjohn1-lofi-lofi-music-587176.mp3"
+    },
+    {
+      "file": "525021-beats-lofi-lofi-music.mp3",
+      "title": "LoFi Music (2)",
+      "artist": "prettyjohn1",
+      "page": "https://pixabay.com/music/beats-lofi-lofi-music-525021/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/05/07/audio_cb2fcd58fa.mp3?filename=prettyjohn1-lofi-lofi-music-525021.mp3"
+    },
+    {
+      "file": "636611-corporate-business-technology-no-copyrig.mp3",
+      "title": "Business Technology",
+      "artist": "MiroMaxMusic",
+      "page": "https://pixabay.com/music/corporate-business-technology-no-copyright-636611/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/11/13/audio_222bdbea04.mp3?filename=miromaxmusic-business-technology-no-copyright-636611.mp3"
+    },
+    {
+      "file": "633148-synth-pop-technology-synthpop-no-copyrig.mp3",
+      "title": "Technology Synthpop",
+      "artist": "MiroMaxMusic",
+      "page": "https://pixabay.com/music/synth-pop-technology-synthpop-no-copyright-633148/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/11/07/audio_d94f024f6e.mp3?filename=miromaxmusic-technology-synthpop-no-copyright-633148.mp3"
+    },
+    {
+      "file": "617560-corporate-digital-technology.mp3",
+      "title": "Digital Technology",
+      "artist": "AtlasAudio",
+      "page": "https://pixabay.com/music/corporate-digital-technology-617560/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/10/08/audio_8c0003cff3.mp3?filename=atlasaudio-digital-technology-617560.mp3"
+    },
+    {
+      "file": "636758-beats-technology-background.mp3",
+      "title": "Technology Background",
+      "artist": "AtlasAudio",
+      "page": "https://pixabay.com/music/beats-technology-background-636758/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/11/13/audio_d89a89a747.mp3?filename=atlasaudio-technology-background-636758.mp3"
+    },
+    {
+      "file": "523169-future-bass-future-bass.mp3",
+      "title": "Future Bass",
+      "artist": "prettyjohn1",
+      "page": "https://pixabay.com/music/future-bass-future-bass-523169/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/04/22/audio_692ee2c13f.mp3?filename=prettyjohn1-future-bass-523169.mp3"
+    },
+    {
+      "file": "499609-future-bass-future-bass.mp3",
+      "title": "Future Bass",
+      "artist": "BombinSound",
+      "page": "https://pixabay.com/music/future-bass-future-bass-499609/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/03/10/audio_909408001b.mp3?filename=bombinsound-future-bass-499609.mp3"
+    },
+    {
+      "file": "525633-future-bass-energetic-upbeat-future-bass.mp3",
+      "title": "Energetic Upbeat Future Bass",
+      "artist": "prettyjohn1",
+      "page": "https://pixabay.com/music/future-bass-energetic-upbeat-future-bass-525633/",
+      "url": "https://cdn.pixabay.com/download/audio/2026/04/27/audio_08497a5dc7.mp3?filename=prettyjohn1-energetic-upbeat-future-bass-525633.mp3"
+    }
+  ]
+}

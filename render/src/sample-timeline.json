@@ -1,0 +1,984 @@
+{
+  "id": "r_2026_12_06_why-is-airport-wi-fi-free",
+  "fps": 30,
+  "durationInFrames": 1793,
+  "outroFrom": 1718,
+  "voiceFile": null,
+  "musicFile": null,
+  "cover": {
+    "headline_lines": [
+      "Airport मा",
+      "Wi-Fi किन",
+      "FREE हुन्छ?"
+    ],
+    "highlight_word": "FREE",
+    "accent_word": "किन",
+    "icon": "wifi",
+    "pose": "thinking"
+  },
+  "coverPhoto": "cutouts/thinking-02.png",
+  "coverGaze": "right",
+  "outroPhoto": "cutouts/thumbs-up-01.png",
+  "scenes": [
+    {
+      "no": 1,
+      "beat": "question",
+      "onScreen": "Why Is Airport Wi-Fi Free? 🤔",
+      "photo": "cutouts/thinking-02.png",
+      "bubble": "bubbles/thinking-02.png",
+      "gaze": "right",
+      "broll": null,
+      "from": 0,
+      "to": 209
+    },
+    {
+      "no": 2,
+      "beat": "reveal",
+      "onScreen": "Free... But Why?",
+      "photo": "cutouts/pointing-03.png",
+      "bubble": "bubbles/pointing-03.png",
+      "gaze": "right",
+      "broll": null,
+      "from": 209,
+      "to": 314
+    },
+    {
+      "no": 3,
+      "beat": "mechanism",
+      "onScreen": "Wi-Fi = Basic Facility",
+      "photo": "cutouts/explaining-02.png",
+      "bubble": "bubbles/explaining-02.png",
+      "gaze": "right",
+      "broll": null,
+      "from": 314,
+      "to": 615
+    },
+    {
+      "no": 4,
+      "beat": "example",
+      "onScreen": "Email • Phone • Ads",
+      "photo": "cutouts/explaining-01.png",
+      "bubble": "bubbles/explaining-01.png",
+      "gaze": "camera",
+      "broll": null,
+      "from": 615,
+      "to": 959
+    },
+    {
+      "no": 5,
+      "beat": "nuance",
+      "onScreen": "Same Network, Many Strangers",
+      "photo": "cutouts/thinking-02.png",
+      "bubble": "bubbles/thinking-02.png",
+      "gaze": "right",
+      "broll": null,
+      "from": 959,
+      "to": 1160
+    },
+    {
+      "no": 6,
+      "beat": "takeaway",
+      "onScreen": "Free Wi-Fi ≠ Free Data",
+      "photo": "cutouts/pointing-01.png",
+      "bubble": "bubbles/pointing-01.png",
+      "gaze": "right",
+      "broll": null,
+      "from": 1160,
+      "to": 1363
+    },
+    {
+      "no": 7,
+      "beat": "action_question",
+      "onScreen": "Avoid Banking on Public Wi-Fi",
+      "photo": "cutouts/thumbs-up-02.png",
+      "bubble": "bubbles/thumbs-up-02.png",
+      "gaze": "camera",
+      "broll": null,
+      "from": 1363,
+      "to": 1718
+    }
+  ],
+  "chunks": [
+    {
+      "words": [
+        {
+          "text": "Airport",
+          "from": 6,
+          "to": 22
+        },
+        {
+          "text": "मा",
+          "from": 22,
+          "to": 28
+        },
+        {
+          "text": "Wi-Fi",
+          "from": 28,
+          "to": 40
+        },
+        {
+          "text": "किन",
+          "from": 40,
+          "to": 48
+        }
+      ],
+      "from": 6,
+      "to": 48
+    },
+    {
+      "words": [
+        {
+          "text": "free",
+          "from": 48,
+          "to": 58
+        },
+        {
+          "text": "हुन्छ?",
+          "from": 58,
+          "to": 83
+        }
+      ],
+      "from": 48,
+      "to": 83
+    },
+    {
+      "words": [
+        {
+          "text": "के",
+          "from": 83,
+          "to": 89
+        },
+        {
+          "text": "airport",
+          "from": 89,
+          "to": 105
+        },
+        {
+          "text": "ले",
+          "from": 105,
+          "to": 111
+        },
+        {
+          "text": "साँच्चै",
+          "from": 111,
+          "to": 127
+        }
+      ],
+      "from": 83,
+      "to": 127
+    },
+    {
+      "words": [
+        {
+          "text": "नै",
+          "from": 127,
+          "to": 133
+        },
+        {
+          "text": "सित्तैमा",
+          "from": 133,
+          "to": 151
+        },
+        {
+          "text": "internet",
+          "from": 151,
+          "to": 169
+        },
+        {
+          "text": "बाँडिरहेको",
+          "from": 169,
+          "to": 191
+        }
+      ],
+      "from": 127,
+      "to": 191
+    },
+    {
+      "words": [
+        {
+          "text": "हो?",
+          "from": 191,
+          "to": 209
+        }
+      ],
+      "from": 191,
+      "to": 209
+    },
+    {
+      "words": [
+        {
+          "text": "Free",
+          "from": 209,
+          "to": 219
+        },
+        {
+          "text": "त",
+          "from": 219,
+          "to": 223
+        },
+        {
+          "text": "हो...",
+          "from": 223,
+          "to": 246
+        }
+      ],
+      "from": 209,
+      "to": 246
+    },
+    {
+      "words": [
+        {
+          "text": "तर",
+          "from": 246,
+          "to": 252
+        },
+        {
+          "text": "यसको",
+          "from": 252,
+          "to": 262
+        },
+        {
+          "text": "पछाडि",
+          "from": 262,
+          "to": 274
+        },
+        {
+          "text": "केही",
+          "from": 274,
+          "to": 284
+        }
+      ],
+      "from": 246,
+      "to": 284
+    },
+    {
+      "words": [
+        {
+          "text": "कारण",
+          "from": 284,
+          "to": 294
+        },
+        {
+          "text": "छन्।",
+          "from": 294,
+          "to": 314
+        }
+      ],
+      "from": 284,
+      "to": 314
+    },
+    {
+      "words": [
+        {
+          "text": "पहिलो,",
+          "from": 314,
+          "to": 333
+        }
+      ],
+      "from": 314,
+      "to": 333
+    },
+    {
+      "words": [
+        {
+          "text": "airport",
+          "from": 333,
+          "to": 349
+        },
+        {
+          "text": "का",
+          "from": 349,
+          "to": 355
+        },
+        {
+          "text": "लागि",
+          "from": 355,
+          "to": 365
+        },
+        {
+          "text": "Wi-Fi",
+          "from": 365,
+          "to": 377
+        }
+      ],
+      "from": 333,
+      "to": 377
+    },
+    {
+      "words": [
+        {
+          "text": "अहिले",
+          "from": 377,
+          "to": 389
+        },
+        {
+          "text": "बिजुली",
+          "from": 389,
+          "to": 403
+        },
+        {
+          "text": "र",
+          "from": 403,
+          "to": 407
+        },
+        {
+          "text": "पानीजस्तै",
+          "from": 407,
+          "to": 427
+        }
+      ],
+      "from": 377,
+      "to": 427
+    },
+    {
+      "words": [
+        {
+          "text": "basic",
+          "from": 427,
+          "to": 439
+        },
+        {
+          "text": "सुविधा",
+          "from": 439,
+          "to": 453
+        },
+        {
+          "text": "भइसकेको",
+          "from": 453,
+          "to": 469
+        },
+        {
+          "text": "छ।",
+          "from": 469,
+          "to": 485
+        }
+      ],
+      "from": 427,
+      "to": 485
+    },
+    {
+      "words": [
+        {
+          "text": "Flight",
+          "from": 485,
+          "to": 499
+        },
+        {
+          "text": "delay",
+          "from": 499,
+          "to": 511
+        },
+        {
+          "text": "हुँदा",
+          "from": 511,
+          "to": 523
+        },
+        {
+          "text": "यात्रुहरू",
+          "from": 523,
+          "to": 543
+        }
+      ],
+      "from": 485,
+      "to": 543
+    },
+    {
+      "words": [
+        {
+          "text": "खुसी",
+          "from": 543,
+          "to": 553
+        },
+        {
+          "text": "रहनु",
+          "from": 553,
+          "to": 563
+        },
+        {
+          "text": "airport",
+          "from": 563,
+          "to": 579
+        },
+        {
+          "text": "कै",
+          "from": 579,
+          "to": 585
+        }
+      ],
+      "from": 543,
+      "to": 585
+    },
+    {
+      "words": [
+        {
+          "text": "फाइदा",
+          "from": 585,
+          "to": 597
+        },
+        {
+          "text": "हो।",
+          "from": 597,
+          "to": 615
+        }
+      ],
+      "from": 585,
+      "to": 615
+    },
+    {
+      "words": [
+        {
+          "text": "दोस्रो,",
+          "from": 615,
+          "to": 636
+        }
+      ],
+      "from": 615,
+      "to": 636
+    },
+    {
+      "words": [
+        {
+          "text": "धेरै",
+          "from": 636,
+          "to": 646
+        },
+        {
+          "text": "airport",
+          "from": 646,
+          "to": 662
+        },
+        {
+          "text": "मा",
+          "from": 662,
+          "to": 668
+        },
+        {
+          "text": "login",
+          "from": 668,
+          "to": 680
+        }
+      ],
+      "from": 636,
+      "to": 680
+    },
+    {
+      "words": [
+        {
+          "text": "गर्दा",
+          "from": 680,
+          "to": 692
+        },
+        {
+          "text": "email",
+          "from": 692,
+          "to": 704
+        },
+        {
+          "text": "वा",
+          "from": 704,
+          "to": 710
+        },
+        {
+          "text": "phone",
+          "from": 710,
+          "to": 722
+        }
+      ],
+      "from": 680,
+      "to": 722
+    },
+    {
+      "words": [
+        {
+          "text": "number",
+          "from": 722,
+          "to": 736
+        },
+        {
+          "text": "माग्छ,",
+          "from": 736,
+          "to": 754
+        }
+      ],
+      "from": 722,
+      "to": 754
+    },
+    {
+      "words": [
+        {
+          "text": "वा",
+          "from": 754,
+          "to": 760
+        },
+        {
+          "text": "पहिले",
+          "from": 760,
+          "to": 772
+        },
+        {
+          "text": "एउटा",
+          "from": 772,
+          "to": 782
+        },
+        {
+          "text": "ad",
+          "from": 782,
+          "to": 788
+        }
+      ],
+      "from": 754,
+      "to": 788
+    },
+    {
+      "words": [
+        {
+          "text": "देखाउँछ।",
+          "from": 788,
+          "to": 817
+        }
+      ],
+      "from": 788,
+      "to": 817
+    },
+    {
+      "words": [
+        {
+          "text": "त्यही",
+          "from": 817,
+          "to": 829
+        },
+        {
+          "text": "information",
+          "from": 829,
+          "to": 853
+        },
+        {
+          "text": "र",
+          "from": 853,
+          "to": 857
+        },
+        {
+          "text": "ad",
+          "from": 857,
+          "to": 863
+        }
+      ],
+      "from": 817,
+      "to": 863
+    },
+    {
+      "words": [
+        {
+          "text": "कहिलेकाहीँ",
+          "from": 863,
+          "to": 885
+        },
+        {
+          "text": "Wi-Fi",
+          "from": 885,
+          "to": 897
+        },
+        {
+          "text": "को",
+          "from": 897,
+          "to": 903
+        },
+        {
+          "text": "खर्च",
+          "from": 903,
+          "to": 913
+        }
+      ],
+      "from": 863,
+      "to": 913
+    },
+    {
+      "words": [
+        {
+          "text": "उठाउने",
+          "from": 913,
+          "to": 927
+        },
+        {
+          "text": "बाटो",
+          "from": 927,
+          "to": 937
+        },
+        {
+          "text": "बन्छ।",
+          "from": 937,
+          "to": 959
+        }
+      ],
+      "from": 913,
+      "to": 959
+    },
+    {
+      "words": [
+        {
+          "text": "तर",
+          "from": 959,
+          "to": 965
+        },
+        {
+          "text": "याद",
+          "from": 965,
+          "to": 973
+        },
+        {
+          "text": "गर्नुहोस्...",
+          "from": 973,
+          "to": 1010
+        }
+      ],
+      "from": 959,
+      "to": 1010
+    },
+    {
+      "words": [
+        {
+          "text": "public",
+          "from": 1010,
+          "to": 1024
+        },
+        {
+          "text": "Wi-Fi",
+          "from": 1024,
+          "to": 1036
+        },
+        {
+          "text": "मा",
+          "from": 1036,
+          "to": 1042
+        },
+        {
+          "text": "तपाईंसँगै",
+          "from": 1042,
+          "to": 1062
+        }
+      ],
+      "from": 1010,
+      "to": 1062
+    },
+    {
+      "words": [
+        {
+          "text": "सयौँ",
+          "from": 1062,
+          "to": 1072
+        },
+        {
+          "text": "अपरिचित",
+          "from": 1072,
+          "to": 1088
+        },
+        {
+          "text": "मानिस",
+          "from": 1088,
+          "to": 1100
+        },
+        {
+          "text": "एउटै",
+          "from": 1100,
+          "to": 1110
+        }
+      ],
+      "from": 1062,
+      "to": 1110
+    },
+    {
+      "words": [
+        {
+          "text": "network",
+          "from": 1110,
+          "to": 1126
+        },
+        {
+          "text": "मा",
+          "from": 1126,
+          "to": 1132
+        },
+        {
+          "text": "हुन्छन्।",
+          "from": 1132,
+          "to": 1160
+        }
+      ],
+      "from": 1110,
+      "to": 1160
+    },
+    {
+      "words": [
+        {
+          "text": "त्यसैले",
+          "from": 1160,
+          "to": 1176
+        },
+        {
+          "text": "airport",
+          "from": 1176,
+          "to": 1192
+        },
+        {
+          "text": "को",
+          "from": 1192,
+          "to": 1198
+        },
+        {
+          "text": "Wi-Fi",
+          "from": 1198,
+          "to": 1210
+        }
+      ],
+      "from": 1160,
+      "to": 1210
+    },
+    {
+      "words": [
+        {
+          "text": "सित्तैमा",
+          "from": 1210,
+          "to": 1228
+        },
+        {
+          "text": "हुन",
+          "from": 1228,
+          "to": 1236
+        },
+        {
+          "text": "सक्छ...",
+          "from": 1236,
+          "to": 1263
+        }
+      ],
+      "from": 1210,
+      "to": 1263
+    },
+    {
+      "words": [
+        {
+          "text": "तर",
+          "from": 1263,
+          "to": 1269
+        },
+        {
+          "text": "तपाईंको",
+          "from": 1269,
+          "to": 1285
+        },
+        {
+          "text": "information",
+          "from": 1285,
+          "to": 1309
+        },
+        {
+          "text": "सित्तैमा",
+          "from": 1309,
+          "to": 1327
+        }
+      ],
+      "from": 1263,
+      "to": 1327
+    },
+    {
+      "words": [
+        {
+          "text": "दिनु",
+          "from": 1327,
+          "to": 1337
+        },
+        {
+          "text": "हुँदैन।",
+          "from": 1337,
+          "to": 1363
+        }
+      ],
+      "from": 1327,
+      "to": 1363
+    },
+    {
+      "words": [
+        {
+          "text": "Public",
+          "from": 1363,
+          "to": 1377
+        },
+        {
+          "text": "Wi-Fi",
+          "from": 1377,
+          "to": 1389
+        },
+        {
+          "text": "मा",
+          "from": 1389,
+          "to": 1395
+        },
+        {
+          "text": "banking",
+          "from": 1395,
+          "to": 1411
+        }
+      ],
+      "from": 1363,
+      "to": 1411
+    },
+    {
+      "words": [
+        {
+          "text": "जस्ता",
+          "from": 1411,
+          "to": 1423
+        },
+        {
+          "text": "काम",
+          "from": 1423,
+          "to": 1431
+        },
+        {
+          "text": "नगर्नुहोस्,",
+          "from": 1431,
+          "to": 1460
+        }
+      ],
+      "from": 1411,
+      "to": 1460
+    },
+    {
+      "words": [
+        {
+          "text": "र",
+          "from": 1460,
+          "to": 1464
+        },
+        {
+          "text": "website",
+          "from": 1464,
+          "to": 1480
+        },
+        {
+          "text": "https",
+          "from": 1480,
+          "to": 1492
+        },
+        {
+          "text": "बाट",
+          "from": 1492,
+          "to": 1500
+        }
+      ],
+      "from": 1460,
+      "to": 1500
+    },
+    {
+      "words": [
+        {
+          "text": "खुलेको",
+          "from": 1500,
+          "to": 1514
+        },
+        {
+          "text": "छ",
+          "from": 1514,
+          "to": 1518
+        },
+        {
+          "text": "कि",
+          "from": 1518,
+          "to": 1524
+        },
+        {
+          "text": "छैन",
+          "from": 1524,
+          "to": 1532
+        }
+      ],
+      "from": 1500,
+      "to": 1532
+    },
+    {
+      "words": [
+        {
+          "text": "हेर्नुहोस्।",
+          "from": 1532,
+          "to": 1566
+        }
+      ],
+      "from": 1532,
+      "to": 1566
+    },
+    {
+      "words": [
+        {
+          "text": "तपाईंले",
+          "from": 1566,
+          "to": 1582
+        },
+        {
+          "text": "airport",
+          "from": 1582,
+          "to": 1598
+        },
+        {
+          "text": "को",
+          "from": 1598,
+          "to": 1604
+        },
+        {
+          "text": "Wi-Fi",
+          "from": 1604,
+          "to": 1616
+        }
+      ],
+      "from": 1566,
+      "to": 1616
+    },
+    {
+      "words": [
+        {
+          "text": "मा",
+          "from": 1616,
+          "to": 1622
+        },
+        {
+          "text": "login",
+          "from": 1622,
+          "to": 1634
+        },
+        {
+          "text": "गर्दा",
+          "from": 1634,
+          "to": 1646
+        },
+        {
+          "text": "के-के",
+          "from": 1646,
+          "to": 1658
+        }
+      ],
+      "from": 1616,
+      "to": 1658
+    },
+    {
+      "words": [
+        {
+          "text": "information",
+          "from": 1658,
+          "to": 1682
+        },
+        {
+          "text": "दिनुभएको",
+          "from": 1682,
+          "to": 1700
+        },
+        {
+          "text": "छ?",
+          "from": 1700,
+          "to": 1712
+        }
+      ],
+      "from": 1658,
+      "to": 1712
+    }
+  ],
+  "estimated": true
+}
