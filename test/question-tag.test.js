@@ -23,5 +23,5 @@ test('full stop after an English word, । after Nepali', () => {
 import { normalizeForTTS } from '../src/normalize.js';
 test('years in English, plain numbers in Nepali', () => {
   const out = normalizeForTTS('2018-19 मा 343 थिए, 16,096 र रु. 75 लाख, 10%', {});
-  assert.equal(out, 'Twenty eighteen to nineteen मा तीन सय त्रिचालीस थिए, सोह्र हजार छयानब्बे र रुपैयाँ पचहत्तर लाख, दश प्रतिशत');
+  assert.equal(out, 'Twenty eighteen nineteen मा तीन सय त्रिचालीस थिए, सोह्र हजार छयानब्बे र रु पचहत्तर लाख, दश प्रतिशत');
 });

@@ -58,10 +58,10 @@ Telegram shows the full script, scores and facts with **Approve · Rewrite · Di
 ### 6. Voice
 `src/normalize.js` turns the script into text the voice reads correctly:
 - terms from `brand/pronunciation.json` (Khalti → खल्ती, 1111 → one one one one)
-- English years and year ranges stay English ("twenty eighteen to nineteen")
+- English years and year ranges stay English ("twenty twenty-five twenty-six")
 - Nepali fiscal years like २०८२/८३ are read in full
 - other plain numbers become Nepali words (16,096 → सोह्र हजार छयानब्बे)
-- रु. becomes रुपैयाँ, % becomes प्रतिशत
+- रु. 500 is read रु पाँच सय, % becomes प्रतिशत
 
 `src/tts.js` sends it to **ElevenLabs Eleven v4** with the creator's cloned voice and gets back the audio plus character timings. Captions still show the original spelling.
 

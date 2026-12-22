@@ -120,10 +120,10 @@ Reel-level options: `caption_style: "compact"` (smaller captions, more words eac
 `src/normalize.js` prepares the text for the voice; captions keep the original spelling.
 
 - Terms in `brand/pronunciation.json`, e.g. `2FA → Two FA`, `Khalti → खल्ती`, `1111 → one one one one`. Add one from Telegram with `/say`, or edit the file, add a test in `test/normalize.test.js` and run `npm test`.
-- English years and ranges stay English: `2025/26 → twenty twenty-five to twenty-six`.
+- English years and ranges stay English: `2025/26 → twenty twenty-five twenty-six`.
 - Nepali fiscal years are read in full: `२०८२/८३ → दुई हजार बयासी-त्रियासी`.
 - Other numbers become Nepali words: `16,096 → सोह्र हजार छयानब्बे`. Numbers before English units stay English.
-- `रु.` → रुपैयाँ, `%` → प्रतिशत. `{{n:2028}}` leaves a number exactly as written.
+- `रु. 500` → रु पाँच सय, `%` → प्रतिशत. `{{n:2028}}` leaves a number exactly as written.
 - In mixed sentences ending with an English word, the script uses `.` rather than `।`.
 
 ## Video

@@ -141,17 +141,18 @@ export function normalizeForTTS(text, terms = loadDictionary()) {
   const dev = (x) => Number([...x].map((c) => '०१२३४५६७८९'.indexOf(c)).join(''));
   out = out.replace(/([२][०-९]{3})\s?[\/-]\s?([०-९]{2})(?![०-९])/g, (_, y, lo) => `${nepaliNumber(dev(y))}-${nepaliNumber(dev(lo))}`);
 
-  // 4a. Year ranges (2018-19, 2023–24, 2025/26) in English: "Twenty eighteen to nineteen".
+  // 4a. Year ranges (2018-19, 2023–24, 2025/26) in English, said the way Puran says them:
+  //     "Twenty twenty-five twenty-six" (no "to").
   out = out.replace(new RegExp(`${B_START}((?:19|20)\\d{2})\\s?[-–/]\\s?(\\d{2})${B_END}`, 'g'),
-    (_, y, lo) => `${capitalize(yearToWords(Number(y)))} to ${numberToWords(Number(lo))}`);
+    (_, y, lo) => `${capitalize(yearToWords(Number(y)))} ${numberToWords(Number(lo))}`);
 
   // 4. Years 1900-2099 read in English.
   out = out.replace(new RegExp(`${B_START}(19|20)(\\d{2})${B_END}(?![,.]\\d)`, 'g'),
     (m) => capitalize(yearToWords(Number(m))));
 
   // 5. Other plain numbers (343, 16,096, रु. 75 लाख) in Nepali words. Not inside Latin tokens,
-  //    decimals or escapes. "रु." is said as रुपैयाँ.
-  out = out.replace(/रु\.\s?/g, 'रुपैयाँ ');
+  //    decimals or escapes. "रु." stays रु (dot dropped so the voice doesn't pause): "रु पाँच सय".
+  out = out.replace(/रु\.\s?/g, 'रु ');
   out = out.replace(/(?<![A-Za-z0-9.,\u0000])(?<![A-Za-z] )(\d{1,3}(?:,\d{2,3})+|\d+)(%?)(?![A-Za-z0-9\u0000]|[.,]\d)/g,
     (m, num, pct) => `${nepaliNumber(Number(num.replace(/,/g, '')))}${pct ? ' प्रतिशत' : ''}`);
 
