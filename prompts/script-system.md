@@ -86,4 +86,5 @@ Return **only** a single JSON object that matches `schema/script.schema.json`. N
 {{EXAMPLES}}
 
 - Word choice (Puran): write "नचिनेको" (unknown/unfamiliar), never "अनचिनेको".
+- Government offices by their Nepali name, not English acronyms: "वैदेशिक रोजगार विभाग" (not DoFE).
 - Punctuation (Puran): when a sentence ends with an English word, end it with a full stop "." not "।" (e.g. "... CrashLoopBackOff मा छन्।" but "... successfully rolled out.").

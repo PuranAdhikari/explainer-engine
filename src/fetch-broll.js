@@ -16,8 +16,8 @@
 
 import 'dotenv/config';
 import { complete } from './llm.js';
-import { copyFileSync, createWriteStream, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { extname } from 'node:path';
+import { copyFileSync, createWriteStream, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { basename, extname, resolve } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { ROOT } from './lib.js';
 import { join } from 'node:path';
@@ -69,6 +69,22 @@ const candPath = join(dir, 'broll-candidates.json');
 const result = existsSync(mapPath) && opts.scene ? JSON.parse(readFileSync(mapPath, 'utf8')) : {};
 const cache = existsSync(candPath) ? JSON.parse(readFileSync(candPath, 'utf8')) : {};
 const used = new Set(Object.values(result).flatMap((r) => [r.id, ...(r.extras ?? []).map((e) => e.id)]).filter(Boolean));
+
+// Clips already used in other reels: picked only when no unused clip fits the scene.
+const usedElsewhere = new Set();
+try {
+  const outRoot = join(ROOT, 'output');
+  for (const d of readdirSync(outRoot)) {
+    if (!d.startsWith('r_') || d === basename(resolve(dir))) continue;
+    const f = join(outRoot, d, 'broll.json');
+    if (!existsSync(f)) continue;
+    for (const r of Object.values(JSON.parse(readFileSync(f, 'utf8')))) {
+      if (r?.id) usedElsewhere.add(r.id);
+      for (const e of r?.extras ?? []) if (e?.id) usedElsewhere.add(e.id);
+    }
+  }
+} catch { /* no history: nothing to avoid */ }
+const freshFirst = (cands) => [...cands.filter((c) => !usedElsewhere.has(c.id)), ...cands.filter((c) => usedElsewhere.has(c.id))];
 
 let searchesOk = 0;
 let searchesFailed = 0;
@@ -308,9 +324,10 @@ for (const scene of scenes) {
   const { emoji, list } = entry;
   // Re-sort cached lists with the current ranking (video first).
   list.sort((a, b) => rankValue(b) - rankValue(a));
-  const good = list.filter((c) => fits(c) && !used.has(c.id));
+  // Fitting clips, ones not used in earlier reels first.
+  const good = freshFirst(list.filter((c) => fits(c) && !used.has(c.id)));
   // Swapping: walk down the good ones, then the rest, then a graphic.
-  const pool = opts.scene ? [...good, ...list.filter((c) => !fits(c) && c.score >= 4 && !used.has(c.id))] : good;
+  const pool = opts.scene ? [...good, ...freshFirst(list.filter((c) => !fits(c) && c.score >= 4 && !used.has(c.id)))] : good;
   // Take the first candidate (after `skip`) that downloads; skip any that fail.
   let pick = null;
   let file = null;
@@ -339,11 +356,11 @@ for (const scene of scenes) {
     // Icon for a short graphic cut in long scenes that have too few clips.
     emoji: emoji && !ABSTRACT_EMOJI.test(emoji) ? emoji : (scene.diagram?.nodes?.[0]?.icon ?? null),
   };
-  console.log(`scene ${scene.no} (${scene.beat}): ${pick.src} ${pick.kind} ${pick.width}x${pick.height} score ${pick.score} — ${pick.why ?? pick.tags}`);
+  console.log(`scene ${scene.no} (${scene.beat}): ${pick.src} ${pick.kind} ${pick.width}x${pick.height} score ${pick.score}${usedElsewhere.has(pick.id) ? ' (also used in an earlier reel: nothing unused fit)' : ''} — ${pick.why ?? pick.tags}`);
 
   // Extra shots so the scene can cut every 2–3 seconds (only clips that also fit well).
   const extras = [];
-  for (const c of good.filter((x) => x.id !== pick.id && !used.has(x.id) && (x.kind === 'video' || pick.kind === 'image')).slice(0, extraShotsFor(scene))) {
+  for (const c of good.filter((x) => x.id !== pick.id && !used.has(x.id) && !usedElsewhere.has(x.id) && (x.kind === 'video' || pick.kind === 'image')).slice(0, extraShotsFor(scene))) {
     const f = `scene-${scene.no}-${String.fromCharCode(98 + extras.length)}.${c.kind === 'video' ? 'mp4' : 'jpg'}`;
     try {
       await fetchClip(scene, entry, c, join(outDir, f));

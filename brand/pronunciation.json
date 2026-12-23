@@ -55,7 +55,9 @@
     "World Cup": "वर्ल्ड कप",
     "free stream ad": "फ्री स्ट्रिम एड",
     "Nepal Clearing House": "नेपाल क्लियरिङ हाउस",
-    "Hello Sarkar": "हेलो सरकार"
+    "Hello Sarkar": "हेलो सरकार",
+    "DoFE": "वैदेशिक रोजगार विभाग",
+    "EPS Korea Branch": "ईपीएस कोरिया ब्रान्च"
   },
   "rules": {
     "digit_plus_latin_letters": "Tokens like 2FA, 5G, 4K are read as English digit words.",
